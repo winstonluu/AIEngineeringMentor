@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="AIEngineeringMentor.Api/AIEngineeringMentor.Api.csproj" />
+    <Project Path="AIEngineeringMentor.Application/AIEngineeringMentor.Application.csproj" />
+    <Project Path="AIEngineeringMentor.Domain/AIEngineeringMentor.Domain.csproj" />
+    <Project Path="AIEngineeringMentor.Infrastructure/AIEngineeringMentor.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="AIEngineeringMentor.IntegrationTests/AIEngineeringMentor.IntegrationTests.csproj" />
+    <Project Path="AIEngineeringMentor.UnitTests/AIEngineeringMentor.UnitTests.csproj" />
+  </Folder>
+</Solution>

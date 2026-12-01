@@ -1,0 +1,12 @@
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Domain\bin\Debug\net10.0\AIEngineeringMentor.Domain.deps.json
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Domain\bin\Debug\net10.0\AIEngineeringMentor.Domain.dll
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Domain\bin\Debug\net10.0\AIEngineeringMentor.Domain.pdb
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Domain\obj\Debug\net10.0\AIEngineeringMentor.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Domain\obj\Debug\net10.0\AIEngineeringMentor.Domain.AssemblyInfoInputs.cache
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Domain\obj\Debug\net10.0\AIEngineeringMentor.Domain.AssemblyInfo.cs
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Domain\obj\Debug\net10.0\AIEngineeringMentor.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Domain\obj\Debug\net10.0\AIEngineeringMentor.Domain.dll
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Domain\obj\Debug\net10.0\refint\AIEngineeringMentor.Domain.dll
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Domain\obj\Debug\net10.0\AIEngineeringMentor.Domain.pdb
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Domain\obj\Debug\net10.0\ref\AIEngineeringMentor.Domain.dll
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Domain\obj\Debug\net10.0\AIEngine.763B6B49.Up2Date

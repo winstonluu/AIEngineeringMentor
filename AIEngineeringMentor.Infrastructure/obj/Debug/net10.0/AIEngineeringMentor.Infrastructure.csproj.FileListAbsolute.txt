@@ -1,0 +1,17 @@
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Infrastructure\bin\Debug\net10.0\AIEngineeringMentor.Infrastructure.deps.json
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Infrastructure\bin\Debug\net10.0\AIEngineeringMentor.Infrastructure.dll
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Infrastructure\bin\Debug\net10.0\AIEngineeringMentor.Infrastructure.pdb
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Infrastructure\bin\Debug\net10.0\AIEngineeringMentor.Application.dll
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Infrastructure\bin\Debug\net10.0\AIEngineeringMentor.Domain.dll
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Infrastructure\bin\Debug\net10.0\AIEngineeringMentor.Application.pdb
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Infrastructure\bin\Debug\net10.0\AIEngineeringMentor.Domain.pdb
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Infrastructure\obj\Debug\net10.0\AIEngineeringMentor.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Infrastructure\obj\Debug\net10.0\AIEngineeringMentor.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Infrastructure\obj\Debug\net10.0\AIEngineeringMentor.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Infrastructure\obj\Debug\net10.0\AIEngineeringMentor.Infrastructure.AssemblyInfo.cs
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Infrastructure\obj\Debug\net10.0\AIEngineeringMentor.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Infrastructure\obj\Debug\net10.0\AIEngine.BB362387.Up2Date
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Infrastructure\obj\Debug\net10.0\AIEngineeringMentor.Infrastructure.dll
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Infrastructure\obj\Debug\net10.0\refint\AIEngineeringMentor.Infrastructure.dll
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Infrastructure\obj\Debug\net10.0\AIEngineeringMentor.Infrastructure.pdb
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Infrastructure\obj\Debug\net10.0\ref\AIEngineeringMentor.Infrastructure.dll

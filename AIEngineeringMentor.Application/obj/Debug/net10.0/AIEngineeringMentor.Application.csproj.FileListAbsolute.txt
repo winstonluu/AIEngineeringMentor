@@ -1,0 +1,15 @@
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Application\bin\Debug\net10.0\AIEngineeringMentor.Application.deps.json
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Application\bin\Debug\net10.0\AIEngineeringMentor.Application.dll
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Application\bin\Debug\net10.0\AIEngineeringMentor.Application.pdb
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Application\bin\Debug\net10.0\AIEngineeringMentor.Domain.dll
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Application\bin\Debug\net10.0\AIEngineeringMentor.Domain.pdb
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Application\obj\Debug\net10.0\AIEngineeringMentor.Application.csproj.AssemblyReference.cache
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Application\obj\Debug\net10.0\AIEngineeringMentor.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Application\obj\Debug\net10.0\AIEngineeringMentor.Application.AssemblyInfoInputs.cache
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Application\obj\Debug\net10.0\AIEngineeringMentor.Application.AssemblyInfo.cs
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Application\obj\Debug\net10.0\AIEngineeringMentor.Application.csproj.CoreCompileInputs.cache
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Application\obj\Debug\net10.0\AIEngine.B812F7F8.Up2Date
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Application\obj\Debug\net10.0\AIEngineeringMentor.Application.dll
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Application\obj\Debug\net10.0\refint\AIEngineeringMentor.Application.dll
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Application\obj\Debug\net10.0\AIEngineeringMentor.Application.pdb
+C:\Users\Rayna\Documents\Winston\AIEngineeringMentor\AIEngineeringMentor.Application\obj\Debug\net10.0\ref\AIEngineeringMentor.Application.dll
