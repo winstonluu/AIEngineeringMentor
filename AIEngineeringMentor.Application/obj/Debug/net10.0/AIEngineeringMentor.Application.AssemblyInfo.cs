@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AIEngineeringMentor.Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+64b508c25f13270cf7e48886b434347919ea50db")]
 [assembly: System.Reflection.AssemblyProductAttribute("AIEngineeringMentor.Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AIEngineeringMentor.Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

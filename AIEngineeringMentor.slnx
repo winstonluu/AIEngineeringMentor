@@ -9,4 +9,11 @@
     <Project Path="AIEngineeringMentor.IntegrationTests/AIEngineeringMentor.IntegrationTests.csproj" />
     <Project Path="AIEngineeringMentor.UnitTests/AIEngineeringMentor.UnitTests.csproj" />
   </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path="compose.yaml" />
+    <File Path=".env" />
+    <File Path=".env.example" />
+    <File Path=".gitignore" />
+    <File Path="README.md" />
+  </Folder>
 </Solution>
